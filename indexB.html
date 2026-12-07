@@ -36,6 +36,7 @@
     <link rel="stylesheet" href="om/css/contacts.css" />
     <link rel="stylesheet" href="om/css/faq.css" />
     <link rel="stylesheet" href="om/css/bar.css" />
+    <link rel="stylesheet" href="om/css/popups.css" />
     <script src="/_t/l.js" defer data-cfasync="false"></script>
 </head>
 
@@ -133,7 +134,7 @@
 </section>
 
 <!-- CHOOSE YOUR GOAL (Figma 9619:7141, 390×751): банер OneMembership + 4 цілі.
-     Банер з ціною і кожна картка цілі — посилання на оплату (поп-апи програм у цій версії не потрібні). -->
+     Банер з ціною — посилання на оплату; картки цілей відкривають поп-апи програм (src/parts/09-popups.html). -->
 <section class="goal om-glow">
   <h2 class="om-title">Choose your goal</h2>
 
@@ -151,22 +152,22 @@
   </a>
 
   <ul class="goal__grid">
-    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+    <li><button class="goal__card" type="button" data-popup="pop-zero" aria-haspopup="dialog">
       <img class="goal__img" src="om/images/goal/goal1.webp" width="168" height="77" alt="Woman stretching on the floor" loading="lazy">
       <span class="goal__label"><span>Start<br>from zero</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
-    </a></li>
-    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+    </button></li>
+    <li><button class="goal__card" type="button" data-popup="pop-mobility" aria-haspopup="dialog">
       <img class="goal__img" src="om/images/goal/goal2.webp" width="168" height="77" alt="Woman in a backbend pose" loading="lazy">
       <span class="goal__label"><span>Improve<br>mobility</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
-    </a></li>
-    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+    </button></li>
+    <li><button class="goal__card" type="button" data-popup="pop-strength" aria-haspopup="dialog">
       <img class="goal__img" src="om/images/goal/goal3.webp" width="168" height="77" alt="Woman training with a dumbbell" loading="lazy">
       <span class="goal__label"><span>Build<br>strength</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
-    </a></li>
-    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+    </button></li>
+    <li><button class="goal__card" type="button" data-popup="pop-splits" aria-haspopup="dialog">
       <img class="goal__img" src="om/images/goal/goal4.webp" width="168" height="77" alt="Woman in a front split" loading="lazy">
       <span class="goal__label"><span>Front or<br>middle splits</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
-    </a></li>
+    </button></li>
   </ul>
 </section>
 
@@ -576,6 +577,11 @@
   </div>
 </section>
 
+<!-- ПОП-АПИ ЦІЛЕЙ (Figma секція «поп-апи» 9585:30079): відкриваються з карток «Choose your goal» (data-popup).
+     Усередині — акордеон програм: розгорнута одна, клік по банеру відкриває іншу (розгорнуті стани — кадри
+     «IMPROVE MOBILITY 1…3», «BUILD STRENGTH 2…4», «FRONT OR MIDDLE SPLITS 6»). Кнопка GET MY PLAN — оплата.
+     Банери програм — експорт Figma 3× (стилізовані написи League Gothic і маски фото). -->
+
 </div>
 
 <!-- FIXED ACTION BAR (Figma 8198:4694, 390×159): поза .page, власний zoom; з'являється після прокрутки > 200px (om/js/bar.js з «сука 83»). -->
@@ -587,10 +593,303 @@
     </a>
     <a class="om-btn bar__btn check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Start today <img src="om/images/bar/arrow.svg" width="37.24" height="35.12" alt=""></a>
 </section>
+
+<div class="pop" id="pop-zero" role="dialog" aria-modal="true" aria-labelledby="pop-zero-t" aria-hidden="true"><!-- Figma 9619:7296 -->
+  <div class="pop__box">
+    <button class="pop__close" type="button" aria-label="Close"><img src="om/images/popup/close.svg" width="14" height="14" alt=""></button>
+    <h2 class="pop__title" id="pop-zero-t">Start from zero</h2>
+    <ul class="prog">
+      <li class="prog__item is-open">
+        <button class="prog__banner" type="button" aria-expanded="true" aria-controls="pop-zero-beginner-mobility">
+          <img class="prog__img" src="om/images/popup/beginner-mobility.webp" width="294" height="104.67" alt="Beginner Mobility" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-zero-beginner-mobility"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Beginner Mobility</p>
+            <p class="prog__tags"><span>Beginner</span><span>15–20 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>0</b><span>pressure built<br>for real<br>beginners</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-zero-upper-body">
+          <img class="prog__img" src="om/images/popup/upper-body.webp" width="294" height="104.67" alt="Upper Body Mobility" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-zero-upper-body"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Upper Body Mobility</p>
+            <p class="prog__tags"><span>Beginner friendly</span><span>12–17 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>complete<br>training<br>sessions</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>progressive<br>exercises</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-zero-fit">
+          <img class="prog__img" src="om/images/popup/fit.webp" width="294" height="104.67" alt="Fit Program" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-zero-fit"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Fit Program</p>
+            <p class="prog__tags"><span>Beginner–Intermediate</span><span>Foundation</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>complete<br>training<br>sessions</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>20-25</b><span>min<br>per<br>workout</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>3-4</b><span>sessions<br>per<br>week</span></p>
+          </div>
+        </div></div></div>
+      </li>
+    </ul>
+    <a class="om-btn pop__btn check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Get my plan</a>
+  </div>
+</div>
+<div class="pop" id="pop-mobility" role="dialog" aria-modal="true" aria-labelledby="pop-mobility-t" aria-hidden="true"><!-- Figma 9619:7878 -->
+  <div class="pop__box">
+    <button class="pop__close" type="button" aria-label="Close"><img src="om/images/popup/close.svg" width="14" height="14" alt=""></button>
+    <h2 class="pop__title" id="pop-mobility-t">Improve mobility</h2>
+    <ul class="prog">
+      <li class="prog__item is-open">
+        <button class="prog__banner" type="button" aria-expanded="true" aria-controls="pop-mobility-beginner-mobility">
+          <img class="prog__img" src="om/images/popup/beginner-mobility.webp" width="294" height="104.67" alt="Beginner Mobility" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-mobility-beginner-mobility"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Beginner Mobility</p>
+            <p class="prog__tags"><span>Beginner</span><span>15–20 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>0</b><span>pressure built<br>for real<br>beginners</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-mobility-full-body">
+          <img class="prog__img" src="om/images/popup/full-body.webp" width="294" height="104.67" alt="Full Body Mobility" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-mobility-full-body"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Full Body Mobility</p>
+            <p class="prog__tags"><span>Intermediate</span><span>20–25 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>42</b><span>full-body<br>guided<br>lessons</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>progressive<br>exercises</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-mobility-hip">
+          <img class="prog__img" src="om/images/popup/hip.webp" width="294" height="104.67" alt="Hip Mobility" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-mobility-hip"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Hip Mobility</p>
+            <p class="prog__tags"><span>Medium</span><span>20 min/day</span></p>
+          </div>
+          <div class="prog__stats prog__stats--4">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>exercises<br>and their<br>variations</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>20</b><span>minutes<br>per<br>session</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-mobility-upper-body">
+          <img class="prog__img" src="om/images/popup/upper-body.webp" width="294" height="104.67" alt="Upper Body Mobility" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-mobility-upper-body"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Upper Body Mobility</p>
+            <p class="prog__tags"><span>Beginner friendly</span><span>12–17 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>complete<br>training<br>sessions</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>progressive<br>exercises</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+    </ul>
+    <a class="om-btn pop__btn check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Get my plan</a>
+  </div>
+</div>
+<div class="pop" id="pop-strength" role="dialog" aria-modal="true" aria-labelledby="pop-strength-t" aria-hidden="true"><!-- Figma 9619:8106 -->
+  <div class="pop__box">
+    <button class="pop__close" type="button" aria-label="Close"><img src="om/images/popup/close.svg" width="14" height="14" alt=""></button>
+    <h2 class="pop__title" id="pop-strength-t">Build strength</h2>
+    <ul class="prog">
+      <li class="prog__item is-open">
+        <button class="prog__banner" type="button" aria-expanded="true" aria-controls="pop-strength-handstand">
+          <img class="prog__img" src="om/images/popup/handstand.webp" width="294" height="104.67" alt="Handstand Mastery" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-strength-handstand"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Handstand</p>
+            <p class="prog__tags"><span>Intermediate</span><span>20–25 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>42</b><span>full-body<br>guided<br>lessons</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>progressive<br>exercises</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-strength-fit">
+          <img class="prog__img" src="om/images/popup/fit.webp" width="294" height="104.67" alt="Fit Program" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-strength-fit"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Fit Program</p>
+            <p class="prog__tags"><span>Beginner–Intermediate</span><span>Foundation</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>complete<br>training<br>sessions</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>20-25</b><span>min<br>per<br>workout</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>3-4</b><span>sessions<br>per<br>week</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-strength-glutes">
+          <img class="prog__img" src="om/images/popup/glutes.webp" width="294" height="104.67" alt="Glutes Program" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-strength-glutes"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Glutes Program</p>
+            <p class="prog__tags"><span>Medium</span><span>20 min/day</span></p>
+          </div>
+          <div class="prog__stats prog__stats--4">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>exercises<br>and their<br>variations</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>20</b><span>minutes<br>per<br>session</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-strength-core">
+          <img class="prog__img" src="om/images/popup/core.webp" width="294" height="104.67" alt="Strong Core Program" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-strength-core"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Strong Core Program</p>
+            <p class="prog__tags"><span>Medium</span><span>20 min/day</span></p>
+          </div>
+          <div class="prog__stats prog__stats--4">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>exercises<br>and their<br>variations</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>20</b><span>minutes<br>per<br>session</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+    </ul>
+    <a class="om-btn pop__btn check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Get my plan</a>
+  </div>
+</div>
+<div class="pop pop--long" id="pop-splits" role="dialog" aria-modal="true" aria-labelledby="pop-splits-t" aria-hidden="true"><!-- Figma 9619:8615 -->
+  <div class="pop__box">
+    <button class="pop__close" type="button" aria-label="Close"><img src="om/images/popup/close.svg" width="14" height="14" alt=""></button>
+    <h2 class="pop__title" id="pop-splits-t">Front or middle splits</h2>
+    <ul class="prog">
+      <li class="prog__item is-open">
+        <button class="prog__banner" type="button" aria-expanded="true" aria-controls="pop-splits-middle-split">
+          <img class="prog__img" src="om/images/popup/middle-split.webp" width="294" height="104.67" alt="Open your middle split" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-splits-middle-split"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Middle Split</p>
+            <p class="prog__tags"><span>Medium</span><span>20 min/day</span></p>
+          </div>
+          <div class="prog__stats">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>exercises<br>and their<br>variations</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+      <li class="prog__item">
+        <button class="prog__banner" type="button" aria-expanded="false" aria-controls="pop-splits-front-split">
+          <img class="prog__img" src="om/images/popup/front-split.webp" width="294" height="104.67" alt="Reach your front split" loading="lazy">
+          <img class="prog__arrow" src="om/images/popup/arrow-down.svg" width="34.44" height="34.52" alt="">
+        </button>
+        <div class="prog__more" id="pop-splits-front-split"><div class="prog__clip"><div class="prog__box">
+          <div class="prog__head">
+            <p class="prog__name">Front Split</p>
+            <p class="prog__tags"><span>Medium</span><span>20 min/day</span></p>
+          </div>
+          <div class="prog__stats prog__stats--4">
+            <p class="prog__stat"><b>30</b><span>guided lessons<br>in a clear<br>sequence</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>100+</b><span>exercises<br>and their<br>variations</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>20</b><span>minutes<br>per<br>session</span></p>
+            <img class="prog__div" src="om/images/popup/divider.svg" width="1" height="65" alt="">
+            <p class="prog__stat"><b>1 month</b><span>replay any<br>lesson during<br>your access</span></p>
+          </div>
+        </div></div></div>
+      </li>
+    </ul>
+    <a class="om-btn pop__btn check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Get my plan</a>
+  </div>
+</div>
 <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="om/js/sliders.js"></script>
 <script src="om/js/faq.js"></script>
 <script src="om/js/bar.js"></script>
+<script src="om/js/popups.js"></script>
 <!--th:pay=11--></body>
 
 </html>
