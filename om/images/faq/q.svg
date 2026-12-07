@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="49.2" height="54.2" viewBox="0 0 49.2 54.2" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame 2147235266" filter="url(#filter0_d_0_4)">
+<rect x="11.1" y="11.1" width="27" height="32" rx="8" fill="#F90E0E" shape-rendering="crispEdges"/>
+<rect x="11.1" y="11.1" width="27" height="32" rx="8" fill="url(#paint0_radial_0_4)" shape-rendering="crispEdges"/>
+<path id="Q" d="M31.1 26.7877C31.1 28.4535 30.5874 29.8988 29.5622 31.1236L30.1587 31.7621C30.539 32.169 30.5134 32.8083 30.1019 33.1836L29.8265 33.4348C29.4222 33.8036 28.7966 33.7789 28.4226 33.3795L27.7382 32.6486C26.7726 33.1997 25.7236 33.4753 24.5911 33.4753C22.791 33.4753 21.2591 32.8323 19.9955 31.5462C18.7318 30.2479 18.1 28.6617 18.1 26.7877C18.1 24.9136 18.7318 23.3336 19.9955 22.0475C21.2591 20.7492 22.791 20.1 24.5911 20.1C26.3912 20.1 27.923 20.7492 29.1867 22.0475C30.4622 23.3336 31.1 24.9136 31.1 26.7877ZM24.5911 30.995C25.056 30.995 25.5209 30.9154 25.9858 30.7562L24.6191 29.2909C24.2395 28.8838 24.2653 28.2451 24.6765 27.87L24.9522 27.6186C25.3566 27.2497 25.9825 27.2745 26.3564 27.6743L27.8813 29.3047C28.382 28.5698 28.6323 27.7308 28.6323 26.7877C28.6323 25.5628 28.2449 24.5523 27.47 23.7562C26.6951 22.96 25.7355 22.5619 24.5911 22.5619C23.4466 22.5619 22.487 22.96 21.7121 23.7562C20.9372 24.5523 20.5498 25.5628 20.5498 26.7877C20.5498 28.0003 20.9372 29.0046 21.7121 29.8008C22.487 30.5969 23.4466 30.995 24.5911 30.995Z" fill="white"/>
+</g>
+<defs>
+<filter id="filter0_d_0_4" x="0" y="0" width="49.2" height="54.2" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="5.55"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.976471 0 0 0 0 0.054902 0 0 0 0 0.054902 0 0 0 0.52 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_0_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(24.6 11.1) scale(13.5 16)">
+<stop stop-color="#FC3973"/>
+<stop offset="1" stop-color="#FA1458"/>
+</radialGradient>
+</defs>
+</svg>

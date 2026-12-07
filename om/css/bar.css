@@ -1,0 +1,41 @@
+/* ── FIXED ACTION BAR (Figma 8198:4694 «Fixed Action Bar_mobile», 390×159) ──
+   Скелет з «сука 83/ny/css/bar.css»: фіксована знизу, ширина як .page (390 × zoom), по центру.
+   .bar.default — схована, .bar.fixed — показана (om/js/bar.js, прокрутка > 200px). */
+.bar {
+  position: fixed;
+  left: 0; right: 0; bottom: 0;
+  z-index: 100;
+  width: 390px;
+  margin: 0 auto;
+  zoom: var(--z, 1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 24px 24px 45px;
+  border-radius: 32px 32px 0 0;
+  background: rgba(0, 0, 0, .39);
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  box-shadow: 0 -5px 18px rgba(0, 0, 0, .25), inset 0 1px 0 rgba(255, 255, 255, .12);
+  transition: transform .3s ease;
+}
+.bar.default { transform: translateY(calc(100% + 50px)); }
+.bar.fixed { transform: none; }
+.bar__price { display: flex; align-items: center; justify-content: center; gap: 8px; height: 23.725px; }
+.bar__today { font-weight: 700; font-size: 16px; line-height: 16px; text-transform: uppercase; }
+.bar__new { font-weight: 700; font-size: 33px; line-height: 24px; } /* Figma «Union» 55×24 — контур «€19» */
+.bar__old { position: relative; padding-left: 5px; white-space: nowrap; }
+.bar__old s { opacity: .7; text-decoration: none; font-weight: 700; font-size: 20px; line-height: 16px; }
+.bar__old small { font-size: 14px; }
+.bar__old img { position: absolute; left: 0; top: 7px; width: 89px; height: 2px; transform: rotate(6.3deg); }
+.bar__btn {
+  gap: 6px;
+  padding: 12px 20px;
+  border-radius: 100px;
+  font-family: 'Inter', sans-serif;
+  font-size: 22px;
+  line-height: 25.858px;
+  text-shadow: 0 0 9px rgba(255, 255, 255, .25);
+}
+.bar__btn img { width: 37.24px; height: 35.12px; margin: -10.06px -11.12px -10.06px -9px; } /* svg зі світінням: стрілка 17×15 */

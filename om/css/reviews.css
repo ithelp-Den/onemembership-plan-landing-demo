@@ -1,0 +1,48 @@
+/* ── REAL PEOPLE. REAL PROGRESS (Figma 9588:35710, 390×571) ──
+   Слайд 342: два фото 171×150 («before» / «after N weeks»), цитата, автор. Swiper — om/js/sliders.js. */
+.rv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 40px 24px;
+  background: #000;
+}
+.rv__title { /* Figma: Anton 45 / 53, text-box-trim → блок 92px */
+  height: 92px;
+  margin-top: 2px;
+  margin-bottom: 7px;
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 53px;
+  text-transform: uppercase;
+}
+.rv__swiper { width: 342px; height: 290px; margin: 0 !important; overflow: hidden; }
+.rv__slide { display: flex; flex-direction: column; gap: 8px; width: 342px !important; }
+.rv__photos { display: flex; width: 100%; height: 150.074px; }
+.rv__photo { position: relative; flex: 1 1 0; overflow: hidden; background: #000; }
+.rv__photo:first-child { border-radius: 18.342px 0 0 18.342px; }
+.rv__photo:last-child { border-radius: 0 18.342px 18.342px 0; }
+.rv__photo img { width: 100%; height: 100%; object-fit: cover; }
+.rv__tag {
+  position: absolute;
+  left: 9.62px;
+  top: 8.88px;
+  padding: 4.5px 10.36px 3.5px;
+  border-radius: 74px;
+  background: #fff;
+  font-size: 11.839px;
+  line-height: 14.8px;
+  color: #000;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.rv__quote { display: flex; align-items: flex-start; gap: 8px; margin: 0; }
+.rv__quote img { flex: none; margin-top: 2px; }
+.rv__quote p { font-size: 14px; line-height: 17.6px; }
+.rv__author { display: flex; align-items: center; gap: 8px; }
+.rv__avatar { width: 29px; height: 29px; border-radius: 50%; object-fit: cover; background: #fff; }
+.rv__author p { display: flex; flex-direction: column; line-height: normal; }
+.rv__author b { font-weight: 700; font-size: 16px; }
+.rv__author span { font-size: 14px; }

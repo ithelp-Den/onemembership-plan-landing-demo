@@ -1,0 +1,112 @@
+/* ── HOW IT WORKS (Figma 9570:11636, 390×943) ──
+   Кроки 342×84: рожеве сяйво зліва + біла картка 252×84 справа з номером «01/02/03» (17%).
+   Картинки кроків (телефон, «Your Plan», кубок) — експорт Figma, виходять за межі картки. */
+.how {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+  padding: 45px 24px;
+  background:
+    radial-gradient(361.81px 471.33px at 50% 50%, #61001c 0%, #490015 25%, #31000e 50%, #180007 75%, #0c0004 87.5%, #000 100%);
+}
+.how .om-title { width: 342px; }
+
+.how__steps { display: flex; flex-direction: column; gap: 32px; width: 342px; }
+.how__step--3 { margin-top: -8px; } /* Figma: між 2 і 3 кроком 24px */
+.how__step {
+  position: relative;
+  height: 84px;
+  border-radius: 12px;
+  background: radial-gradient(218px 200px at 124px 42px, #e60852 0%, #b40640 25%, #82042e 50%, #50021c 75%, #370113 87.5%, #1e000a 100%);
+}
+.how__card {
+  position: absolute;
+  right: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  width: 252px;
+  height: 84px;
+  padding: 14px 10px 10px 24px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: -9px 0 9.6px rgba(0, 0, 0, .18);
+  z-index: 1;
+}
+.how__num { position: absolute; top: 0; height: 84px; opacity: .17; pointer-events: none; }
+.how__step--1 .how__num { left: 56.82%; width: 43.11%; }
+.how__step--2 .how__num { left: 48.68%; width: 51.43%; top: -0.43px; }
+.how__step--3 .how__num { left: 45.58%; width: 54.3%; top: 0.32px; }
+.how__text {
+  position: relative;
+  width: 224px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  color: #000;
+  opacity: .8;
+}
+.how__step--1 .how__text { width: auto; }
+.how__text b { font-weight: 700; color: var(--pink-text); }
+.how__text > span { font-weight: 500; }
+
+.how__pic { position: absolute; pointer-events: none; z-index: 2; }
+.how__step--1 .how__pic { /* Figma «Mask group» 9570:11642: низ телефона згасає (маска — лінійний градієнт 95→121.5px) */
+  left: 10.84px;
+  top: -38px;
+  width: 72.503px;
+  height: 159px;
+  -webkit-mask-image: linear-gradient(180deg, #000 95px, transparent 121.5px);
+  mask-image: linear-gradient(180deg, #000 95px, transparent 121.5px);
+}
+
+/* Міні-картка «Your Plan» (Figma 9570:12741) */
+.how-plan {
+  position: absolute;
+  left: 5px;
+  top: -20px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9.657px;
+  width: 81px;
+  height: 110px;
+  padding: 11.944px 7.517px;
+  border: 1px solid #fa0f5e;
+  border-radius: 9.665px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, .62) 0%, rgba(40, 40, 40, .62) 100%);
+  box-shadow: 0 -2px 21.3px rgba(138, 5, 49, .88);
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 4.503px;
+  line-height: 6px;
+  color: #fff;
+  white-space: nowrap;
+  -webkit-mask-image: linear-gradient(180deg, #000 65.07px, transparent 96.72px);
+  mask-image: linear-gradient(180deg, #000 65.07px, transparent 96.72px);
+}
+.how-plan__head { display: flex; align-items: center; justify-content: space-between; width: 74.071px; height: 9.861px; flex: none; }
+.how-plan__title { font-size: 8.7px; line-height: 9px; }
+.how-plan__week { padding: 1.019px 3.158px; border-radius: 10.188px; background: #ea0e4e; font-size: 6.097px; line-height: 8px; }
+.how-plan__rows { display: flex; flex-direction: column; align-items: center; gap: 4.305px; width: 48px; }
+.how-plan__row { display: flex; align-items: center; justify-content: space-between; width: 70.584px; flex: none; }
+.how-plan__row--first { justify-content: center; gap: 4.192px; }
+.how-plan__row--on {
+  justify-content: center;
+  gap: 7.85px;
+  width: 76.405px;
+  padding: 1.926px 0;
+  border-radius: 2.379px;
+  background: linear-gradient(90deg, #ea0e4e 0%, #f9729a 100%);
+}
+.how-plan__row img { flex: none; }
+.how__step--3 { overflow: hidden; }
+.how__cup { position: absolute; left: -9.2px; top: -20.08px; width: 111.53px; height: 111.53px; pointer-events: none; }
+
+/* Слайдер екранів (Figma 9570:12032): 164×338, крок 178 */
+.how__swiper { width: 366px; margin: 0 !important; overflow: hidden; }
+.how__slide { width: 164px !important; height: 337.655px; }
+.how__slide img { width: 164px; height: 337.655px; }

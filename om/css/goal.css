@@ -1,0 +1,100 @@
+/* ── CHOOSE YOUR GOAL (Figma 9619:7141, 390×751) ──
+   Банер OneMembership 362×219 (ширший за колонку на 10px з кожного боку) і сітка 2×2 карток 167×140. */
+.goal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  padding: 45px 24px;
+  background: radial-gradient(361.81px 375.5px at 50% 50%, #61001c 0%, #490015 25%, #31000e 50%, #180007 75%, #0c0004 87.5%, #000 100%);
+}
+.goal .om-title { width: 342px; }
+
+.goal__om {
+  position: relative;
+  display: block;
+  flex: none;
+  width: 362px;
+  height: 219px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: radial-gradient(229px 168px at 280.5px 123.21px, #fa1458 0%, #d30f49 25%, #ab0a3a 50%, #84052b 75%, #5c001b 100%);
+  isolation: isolate;
+}
+.goal__mark { position: absolute; left: -18.32px; top: 134.53px; width: 398.63px; height: 114.14px; pointer-events: none; }
+.goal__art { position: absolute; left: 162.45px; top: -1.04px; width: 200px; height: 219px; pointer-events: none; }
+.goal__om-body {
+  position: absolute;
+  left: 0;
+  top: -0.35px;
+  width: 274px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 24px 10px 24px 8px;
+}
+.goal__om-name { font-weight: 700; font-size: 24px; line-height: 24px; }
+.goal__om-text { width: 174px; font-size: 14px; line-height: 17.6px; }
+.goal__join {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border-radius: 100px;
+  background: #000;
+}
+.goal__join-label { /* Figma «Union» 78×12 — контур «JOIN NOW» */
+  font-size: 16.6px;
+  line-height: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.goal__join-price {
+  display: flex;
+  align-items: baseline;
+  height: 22.8px;
+  padding: 0 6.84px;
+  border-radius: 76px;
+  background: #fff;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 22.8px;
+  color: var(--pink-soft);
+  white-space: nowrap;
+}
+.goal__join-price small { font-size: 12px; }
+
+.goal__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px 8px;
+  width: 342px;
+}
+.goal__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  height: 140px;
+  padding-bottom: 14px;
+  overflow: hidden;
+  border: 1px solid #000;
+  border-radius: 12px;
+  background: linear-gradient(89.4deg, #8c0029 37.297%, #060505 99.566%);
+}
+.goal__img { width: 168px; height: 77px; margin: -1px -1px 0; border-radius: 12px; flex: none; }
+.goal__label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 0 8px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 16.456px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.goal__label img { width: 27.438px; height: 27.504px; }

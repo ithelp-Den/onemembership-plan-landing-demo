@@ -1,0 +1,77 @@
+/* ── CONTACTS (Figma 9590:36234, 390×361) ──
+   Скелет і платіжні значки — з «сука 83/ny/css/contacts.css»; тут темна версія:
+   фон — винне сяйво (Figma: radial 78,0,22 → 17,1,6), текст білий. */
+.ct {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 30px 20px;
+  background: radial-gradient(195px 94.02px at 50% 86.36px, #4e0016 0%, #30010e 50%, #110106 100%);
+}
+.ct__title {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 66px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.ct__grid { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.ct__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 96.316px;
+  height: 96.316px;
+  border-radius: 24px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .04) 0%, rgba(255, 255, 255, .08) 100%);
+  box-shadow: inset 0 -2px 4px rgba(255, 255, 255, .25), inset 0 2px 4px rgba(0, 0, 0, .1);
+  font-size: 16px;
+  line-height: 17.831px;
+  white-space: nowrap;
+}
+.ct__ig { width: 34px; height: 34px; }
+.ct__mail { display: block; position: relative; width: 36px; height: 30px; }
+.ct__mail::before { /* білий фон під конвертом (Figma Rectangle) */
+  content: '';
+  position: absolute;
+  left: 3.41px; top: 0.81px;
+  width: 29.387px; height: 27.998px;
+  background: #fff;
+}
+.ct__mail img { position: absolute; left: 0; top: 0.81px; width: 36.004px; height: 27.998px; }
+.ct__sup { width: 31.344px; height: 30px; margin-left: -0.344px; }
+.ct__legal {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  font-size: 14px;
+  opacity: .5;
+  text-transform: uppercase;
+}
+.ct__policy { line-height: 16px; text-decoration: underline; text-underline-position: from-font; }
+.ct__copy { line-height: 1.205; white-space: pre-wrap; }
+
+/* платіжні значки 33×20 (Figma Visa … Google Pay) */
+.ct__pay { display: flex; align-items: center; gap: 4px; height: 19.89px; }
+.ct__pm {
+  position: relative;
+  flex: none;
+  width: 33.158px;
+  height: 19.737px;
+  border-radius: 3.158px;
+  overflow: hidden;
+}
+.ct__pm img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ct__pm--b { background: #fff; border: 0.711px solid #afafaf; }
+.ct__pm--visa { background: #0e4595; }
+.ct__pm--visa img { inset: 31.94% 14.59% 31.89% 14.64%; width: auto; height: auto; }
+.ct__pm--mc img { inset: calc(22.51% - .39px) calc(23.09% - .38px) calc(22.41% - .39px) calc(23.12% - .38px); width: auto; height: auto; }
+.ct__pm--klarna img { left: -0.66px; top: 0.98px; width: 33.314px; height: 16.587px; }
+.ct__pm--amazon img { inset: calc(42.17% - .11px) calc(7.58% - .6px) calc(29.95% - .29px) calc(6.91% - .61px); width: auto; height: auto; }
+.ct__pm--gpay img { inset: calc(30.29% - .28px) calc(17.57% - .46px) calc(27.4% - .32px) calc(15.38% - .49px); width: auto; height: auto; }
+.ct__pm--full { border-radius: 0; overflow: visible; }

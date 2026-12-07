@@ -1,0 +1,43 @@
+/* ── FAQ (Figma 9590:36508, елемент 8198:4469 342×198) ──
+   Питання: «Q» 27×32 + жирний текст 16/16 + шеврон 22×14. Відповідь: бульбашка #440f1b з хвостиком
+   і аватаркою 59px праворуч знизу. Стани акордеона — як у «сука 83/ny/css/faq.css». */
+.faq { padding: 40px 24px 40px; background: #000; }
+.faq__list { display: flex; flex-direction: column; gap: 32px; width: 342px; }
+.faq__q {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-align: left;
+}
+.faq__icon { flex: none; width: 49.2px; height: 54.2px; margin: -11.1px; } /* svg з тінню: видима «Q» 27×32 */
+.faq__text { flex: 1 1 auto; font-weight: 700; font-size: 16px; line-height: 16px; }
+.faq__chev { flex: none; width: 22.023px; height: 14px; transition: transform .3s ease; }
+.faq__item.is-open .faq__chev { transform: rotate(180deg); } /* svg — «v», відкрите питання — «^» як у Figma */
+
+.faq__a { overflow: hidden; transition: height .35s ease; }
+.faq__item:not(.is-open) .faq__a { height: 0; }
+.faq__msg { display: flex; align-items: flex-end; gap: 8px; padding-top: 14px; }
+.faq__bubble {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  margin-right: -37px; /* Figma: хвостик (x 238.5) заходить на бульбашку (267.5) на 29px; −29 −8 (gap) → ширина бульбашки 267.5 */
+  padding: 12px 12px 28px;
+  border-radius: 24px;
+  background: var(--wine);
+  font-size: 16px;
+  line-height: 16px;
+}
+.faq__tail { position: relative; flex: none; width: 35.325px; height: 26px; margin-right: 1.2px; }
+.faq__ava {
+  position: relative;
+  flex: none;
+  width: 59px;
+  height: 59px;
+  overflow: hidden;
+  border: 1px solid var(--wine);
+  border-radius: 50%;
+  background: var(--wine);
+}
+.faq__ava img { position: absolute; left: -15px; top: -1px; width: 86px; height: 86px; object-fit: cover; }

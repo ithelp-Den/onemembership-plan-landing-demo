@@ -1,0 +1,229 @@
+/* ── HERO A (Figma 9566:4407, 390×640) і HERO B (Figma 9566:9212, 390×683) ──
+   Координати з Figma у px кадру 390. Спільне: заголовок, нижній блок з CTA і рядком довіри. */
+.hero {
+  position: relative;
+  width: 390px;
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero > * { position: absolute; }
+
+.hero__title {
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  color: #fff;
+  text-align: center;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.hero__bottom {
+  left: 0;
+  width: 390px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 11px;
+  padding: 0 20px 30px;
+  z-index: 5;
+}
+
+/* ───────────── HERO A ───────────── */
+.hero--a {
+  height: 640px;
+  background: radial-gradient(361.81px 320px at 50% 50%, #a0002f 0%, #780023 25%, #500018 50%, #28000c 75%, #140006 87.5%, #0a0003 93.75%, #000 100%);
+}
+.ha-head {
+  left: 24px;
+  top: 40px;
+  width: 335px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  z-index: 4;
+}
+.hero--a .hero__title { font-size: 49px; line-height: 54px; margin-top: -4px; } /* Figma «Union» 287×98 (контур тексту) */
+.ha-sub {
+  width: 342px;
+  font-size: 15px;
+  line-height: 18.86px;
+  text-align: center;
+}
+
+/* «Your Plan» (Figma 9566:6184): 155.5×128.5, поворот −7.25°, 39% */
+.ha-plan {
+  left: 30.36px;
+  top: 228.4px;
+  width: 155.486px;
+  height: 128.541px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8.393px;
+  padding: 8.393px 10.822px;
+  border-radius: 13.914px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, .2) 0%, rgba(102, 102, 102, .2) 100%);
+  opacity: .39;
+  transform: rotate(-7.25deg);
+  font-family: 'Onest', sans-serif;
+  font-weight: 700;
+  font-size: 8.779px;
+  line-height: 11px;
+  color: #fff;
+  z-index: 1;
+}
+.ha-plan__head { display: flex; align-items: center; justify-content: space-between; width: 106.643px; height: 14.198px; }
+.ha-plan__title { font-size: 12.6px; line-height: 14px; }
+.ha-plan__week { padding: 1.467px 4.547px; border-radius: 14.669px; background: #ea0e4e; }
+.ha-plan__rows { display: flex; flex-direction: column; align-items: center; gap: 8.393px; }
+.ha-plan__row { display: flex; align-items: center; justify-content: space-between; width: 137.596px; white-space: nowrap; }
+.ha-plan__row--on {
+  justify-content: center;
+  gap: 15.303px;
+  width: 148.945px;
+  padding: 3.755px 0;
+  border-radius: 4.638px;
+  background: linear-gradient(90deg, #ea0e4e 0%, #f9729a 100%);
+}
+
+/* Фото і маски (Figma 9566:4402) */
+.ha-photo {
+  left: -135.73px;
+  top: 127px;
+  width: 633.615px;
+  height: 422.462px;
+  object-fit: cover;
+  pointer-events: none;
+}
+.ha-photo { z-index: 2; }
+.ha-floor { /* Figma 9562:4399: килимок з другого кадру; маска «Vector 5646» вже в альфі webp */
+  left: -134.632px;
+  top: 472.172px;
+  width: 564.289px;
+  height: 63.645px;
+  pointer-events: none;
+  z-index: 2;
+}
+.ha-arm { /* Figma 9566:5937: рука поверх картки ціни; маска «Vector 5648» вже в альфі webp */
+  left: 52.317px;
+  top: 287.098px;
+  width: 211.195px;
+  height: 179.439px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Скляна картка ціни (Figma 9566:5926): 209×96, рожеве неонове світіння */
+.ha-price {
+  left: 16.45px;
+  top: 337px;
+  width: 209px;
+  height: 96px;
+  border: 1.625px solid #ffb3c8;
+  border-radius: 16.246px;
+  background: rgba(38, 0, 12, .5);
+  -webkit-backdrop-filter: blur(16.55px);
+  backdrop-filter: blur(16.55px);
+  box-shadow:
+    0 0 3px 1px rgba(255, 106, 147, .9),
+    0 0 9px 2px rgba(255, 106, 147, .75),
+    0 0 18px 3px rgba(255, 106, 147, .35),
+    inset 0 0 4px 1px rgba(255, 106, 147, .8),
+    inset 0 0 10px rgba(255, 106, 147, .35);
+  z-index: 3;
+  cursor: pointer;
+}
+.ha-price > * { position: absolute; }
+.ha-price__old {
+  left: 13.43px;
+  top: 9.37px;
+  width: 141px;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 20px;
+  text-align: center;
+  color: rgba(255, 255, 255, .64);
+  white-space: nowrap;
+}
+.ha-price__strike { left: 14.92px; top: 20.37px; width: 139px; height: 1.5px; }
+.ha-price__new {
+  left: 45.64px;
+  top: 30px;
+  width: 81px;
+  font-weight: 700;
+  font-size: 55px;
+  line-height: 48px;
+  text-align: center;
+  color: #fff;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+}
+
+.hero--a .hero__bottom { top: 501px; }
+
+/* ───────────── HERO B ───────────── */
+.hero--b {
+  height: 683px;
+  background: radial-gradient(361.81px 341.5px at 50% 50%, #e40043 0%, #ab0032 25%, #720021 50%, #550019 62.5%, #390011 75%, #1c0008 87.5%, #0e0004 93.75%, #000 100%);
+}
+.hb-title { /* Figma «Frame 2147238110» 320×109 (контур тексту) */
+  left: 0;
+  top: 40px;
+  width: 390px;
+  font-size: 55px;
+  line-height: 57px;
+  z-index: 4;
+}
+.hb-screens { left: 144px; top: 166px; width: 240px; height: 283px; object-fit: cover; opacity: .28; }
+
+.hb-price { display: contents; cursor: pointer; }
+.hb-price > * { position: absolute; }
+.hb-price__circle { left: 201px; top: 263.37px; width: 89.229px; height: 89.229px; }
+.hb-price__badge { left: 263.8px; top: 226px; width: 116.111px; height: 121.209px; }
+.hb-price__new {
+  left: 295.7px;
+  top: 256px;
+  width: 74px;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  line-height: .95;
+}
+.hb-price__new b { font-family: 'Anton', sans-serif; font-weight: 400; font-size: 53.125px; letter-spacing: .53px; }
+.hb-price__new span { font-size: 14px; letter-spacing: .14px; }
+.hb-price__new b span { font-size: inherit; letter-spacing: inherit; }
+.hb-price__reg { left: 222.7px; top: 280px; font-size: 14px; line-height: .95; letter-spacing: .14px; color: #000; white-space: nowrap; }
+.hb-price__old {
+  left: 220.7px;
+  top: 297px;
+  display: flex;
+  flex-direction: column;
+  color: #000;
+  line-height: .95;
+  white-space: nowrap;
+}
+.hb-price__old b { font-weight: 900; font-size: 29.433px; letter-spacing: .29px; }
+.hb-price__old span { font-size: 14px; }
+.hb-price__strike { left: 216.65px; top: 308.82px; width: 57.08px; height: 2.36px; }
+
+.hb-photo { /* Figma «Group 2087330895 1»: 382×432 у (−35;134), картинка 132.5% висоти зі зсувом −32.5% */
+  left: -35px;
+  top: 134px;
+  width: 382.18px;
+  height: 432.384px;
+  object-fit: cover;
+  object-position: 0 100%;
+  pointer-events: none;
+}
+.hb-fade {
+  left: 0;
+  top: 320px;
+  width: 390px;
+  height: 335px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 20.149%, #000 61.94%);
+  pointer-events: none;
+}
+.hb-bottom { top: 497px; }
+.hb-sub { width: 100%; font-size: 14px; line-height: 18px; text-align: center; }
+.hb-sub b { font-weight: 600; }

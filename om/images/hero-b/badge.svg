@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="116.111" height="121.209" viewBox="0 0 116.111 121.209" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Subtract">
+<use xlink:href="#stroke0_0_117" fill="#D9D9D9"/>
+<use xlink:href="#stroke0_0_117" fill="url(#paint0_linear_0_117)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_117" x1="-15.8042" y1="-46.993" x2="88.3814" y2="113.861" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F31758"/>
+<stop offset="1" stop-color="#FC437A"/>
+</linearGradient>
+<path id="stroke0_0_117" d="M55.5068 0C88.9778 0 116.111 27.1335 116.111 60.6045C116.111 94.0755 88.9779 121.209 55.5068 121.209C42.9099 121.209 31.2106 117.366 21.5176 110.788C27.9978 102.659 31.874 92.3614 31.874 81.1572C31.8738 60.3845 18.5595 42.7242 0 36.2373C9.3805 14.9 30.7037 8.40364e-05 55.5068 0Z"/>
+</defs>
+</svg>

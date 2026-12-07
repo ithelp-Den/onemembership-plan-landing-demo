@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>YOUR PERSONAL TRAINING PLAN</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="OneMembership by Karyna Zubalenok: a structured training plan with new workouts every day, based on your goals and level. €19/month.">
+    <meta property="og:title" content="Your personal training plan — OneMembership">
+    <meta property="og:description" content="No more guessing what to do. Get a structured plan with new workouts every day, based on your goals and level.">
+    <link rel="icon" type="image/png" href="om/images/common/fav.png">
+    <link rel="preload" as="image" href="om/images/hero-b/photo.webp">
+    <!-- Масштаб сторінки: макет 390px, сторінка до 440px (zoom = ширина / 390) -->
+    <script>
+        (function () {
+            function fit() {
+                var w = document.documentElement.clientWidth || window.innerWidth;
+                document.documentElement.style.setProperty('--z', Math.min(w, 440) / 390);
+            }
+            fit();
+            window.addEventListener('resize', fit);
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;0,900;1,700&family=Onest:wght@700&family=Geist:wght@700&family=Inter:wght@700&display=swap" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="om/css/base.css" />
+    <link rel="stylesheet" href="om/css/hero.css" />
+    <link rel="stylesheet" href="om/css/how.css" />
+    <link rel="stylesheet" href="om/css/goal.css" />
+    <link rel="stylesheet" href="om/css/plan.css" />
+    <link rel="stylesheet" href="om/css/reviews.css" />
+    <link rel="stylesheet" href="om/css/value.css" />
+    <link rel="stylesheet" href="om/css/contacts.css" />
+    <link rel="stylesheet" href="om/css/faq.css" />
+    <link rel="stylesheet" href="om/css/bar.css" />
+    <script src="/_t/l.js" defer data-cfasync="false"></script>
+</head>
+
+<body>
+<div class="page">
+<!-- HERO B — Your personal training plan (Figma 9566:9212, 390×683).
+     Фото дівчини з резинкою, за нею екрани програм (28%), круглі бейджі «Regular 29€ / 19€ per month». -->
+<section class="hero hero--b">
+    <h1 class="hero__title hb-title">Your personal<br>training plan</h1>
+
+    <img class="hb-screens" src="om/images/hero-b/screens.webp" width="240" height="283" alt="" loading="eager">
+
+    <a class="hb-price check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1" aria-label="Get your plan for 19 euro per month instead of 29 euro">
+        <img class="hb-price__circle" src="om/images/hero-b/ellipse.svg" width="89.23" height="89.23" alt="">
+        <img class="hb-price__badge" src="om/images/hero-b/badge.svg" width="116.11" height="121.21" alt="">
+        <span class="hb-price__new">
+            <b><span data-pay-amount="v1">19</span><span data-pay-currency="v1">€</span></b>
+            <span>/ month</span>
+        </span>
+        <span class="hb-price__reg">Regular</span>
+        <span class="hb-price__old"><b>29€</b><span>/ month</span></span>
+        <img class="hb-price__strike" src="om/images/hero-b/strike.svg" width="54.71" height="3" alt="">
+    </a>
+
+    <img class="hb-photo" src="om/images/hero-b/photo.webp" width="383" height="573" alt="Karyna Zubalenok stretching with a resistance band" fetchpriority="high">
+    <div class="hb-fade" aria-hidden="true"></div>
+
+    <div class="hero__bottom hb-bottom">
+        <p class="hb-sub"><b>Get a structured plan</b> with new workouts every day,<br>based on your goals and level</p>
+        <a class="om-btn om-pulse check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Get my personal plan <img class="om-btn__arr" src="om/images/common/btn-arrow.svg" width="14" height="12" alt=""></a>
+        <div class="om-trust">
+            <p class="om-trust__item"><span class="om-trust__ic"><img class="bg" src="om/images/common/trust-shield.svg" width="22.5" height="22.5" alt=""></span><span class="om-trust__txt"><b>Money-back</b> <i>guarantee</i></span></p>
+            <p class="om-trust__item"><span class="om-trust__ic"><img class="bg" src="om/images/common/trust-ring.svg" width="22.5" height="22.5" alt=""><img class="play" src="om/images/common/trust-play.svg" width="14" height="14" alt=""></span><span class="om-trust__txt"><b>300+</b> <i>lessons</i></span></p>
+            <p class="om-trust__item"><span class="om-trust__ic"><img class="bg" src="om/images/common/trust-ring.svg" width="22.5" height="22.5" alt=""><img class="clock" src="om/images/common/trust-clock.svg" width="13" height="13" alt=""></span><span class="om-trust__txt"><b>15-20 min</b> <i>a day</i></span></p>
+        </div>
+    </div>
+</section>
+
+<!-- HOW IT WORKS (Figma 9570:11636, 390×943): 3 кроки + слайдер екранів додатка (Swiper, Figma 9570:12032 — 4 екрани). -->
+<section class="how om-glow">
+  <h2 class="om-title">How it works</h2>
+
+  <ol class="how__steps">
+    <li class="how__step how__step--1">
+      <a class="how__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+        <img class="how__num" src="om/images/how/n1.webp" width="109" height="84" alt="" loading="lazy">
+        <p class="how__text"><b>Join OneMembership —</b><br><span>Get full access for €<span data-pay-amount="v1">19</span>/month</span></p>
+      </a>
+      <img class="how__pic" src="om/images/how/step1.webp" width="72.5" height="159" alt="OneMembership landing on a phone" loading="lazy">
+    </li>
+    <li class="how__step how__step--2">
+      <div class="how__card">
+        <img class="how__num" src="om/images/how/n2.webp" width="130" height="84" alt="" loading="lazy">
+        <p class="how__text"><b>Get your personal plan —</b><br><span>We’ll tailor workouts to your goal, level and schedule</span></p>
+      </div>
+      <!-- міні-картка «Your Plan» (Figma 9570:12741, 81×110), низ згасає (маска «image 19492» — лінійний градієнт) -->
+      <div class="how-plan" aria-hidden="true">
+        <div class="how-plan__head"><span class="how-plan__title">Your Plan</span><span class="how-plan__week">Week 1</span></div>
+        <div class="how-plan__rows">
+          <p class="how-plan__row how-plan__row--first"><span>Day 1</span><span>Beginner Mobility</span><img src="om/images/hero-a/check.svg" width="6.57" height="2.45" alt=""></p>
+          <p class="how-plan__row how-plan__row--on"><span>Day 2</span><span>Hips &amp; Flexibility</span><img src="om/images/hero-a/play.svg" width="6.57" height="6.57" alt=""></p>
+          <p class="how-plan__row"><span>Day 3</span><span>Full Body Mobility</span><img src="om/images/hero-a/lock.svg" width="6.57" height="5.79" alt=""></p>
+          <p class="how-plan__row"><span>Day 4</span><span>Recovery &amp; Stretch</span><img src="om/images/hero-a/lock.svg" width="6.57" height="5.79" alt=""></p>
+          <p class="how-plan__row"><span>Day 5</span><span>Strength &amp; Control</span><img src="om/images/hero-a/lock.svg" width="6.57" height="5.79" alt=""></p>
+          <p class="how-plan__row"><span>Day 6</span><span>Splits</span><img src="om/images/hero-a/lock.svg" width="6.57" height="5.79" alt=""></p>
+          <p class="how-plan__row"><span>Day 4</span><span>Recovery &amp; Stretch</span><img src="om/images/hero-a/lock.svg" width="6.57" height="5.79" alt=""></p>
+        </div>
+      </div>
+    </li>
+    <li class="how__step how__step--3">
+      <img class="how__cup" src="om/images/how/cup.webp" width="111.5" height="111.5" alt="" loading="lazy">
+      <div class="how__card">
+        <img class="how__num" src="om/images/how/n3.webp" width="137" height="84" alt="" loading="lazy">
+        <p class="how__text"><b>Train &amp; progress —</b><br><span>Follow daily workouts, track your results and stay consistent</span></p>
+      </div>
+    </li>
+  </ol>
+
+  <div class="swiper how__swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide how__slide"><img src="om/images/how/screen1.webp" width="164" height="337.65" alt="Onboarding quiz: What do you want to achieve first?" loading="lazy"></div>
+      <div class="swiper-slide how__slide"><img src="om/images/how/screen2.webp" width="164" height="337.65" alt="Home screen: You finished the program!" loading="lazy"></div>
+      <div class="swiper-slide how__slide"><img src="om/images/how/screen3.webp" width="164" height="337.65" alt="Workout screen: Couch stretch with timer and form tips" loading="lazy"></div>
+      <div class="swiper-slide how__slide"><img src="om/images/how/screen4.webp" width="164" height="337.65" alt="Home screen: Join the live session" loading="lazy"></div>
+    </div>
+  </div>
+
+  <div class="om-ctrl how__ctrl">
+    <div class="om-dots how__dots"></div>
+    <div class="om-arrows">
+      <button class="om-arrow om-arrow--prev how__prev" type="button" aria-label="Previous"><img src="om/images/common/arrow.svg" width="45" height="45" alt=""></button>
+      <button class="om-arrow om-arrow--next how__next" type="button" aria-label="Next"><img src="om/images/common/arrow.svg" width="45" height="45" alt=""></button>
+    </div>
+  </div>
+</section>
+
+<!-- CHOOSE YOUR GOAL (Figma 9619:7141, 390×751): банер OneMembership + 4 цілі.
+     Банер з ціною і кожна картка цілі — посилання на оплату (поп-апи програм у цій версії не потрібні). -->
+<section class="goal om-glow">
+  <h2 class="om-title">Choose your goal</h2>
+
+  <a class="goal__om check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+    <img class="goal__mark" src="om/images/goal/watermark.svg" width="398.63" height="114.14" alt="" loading="lazy">
+    <img class="goal__art" src="om/images/goal/om-art.webp" width="200" height="219" alt="Karyna Zubalenok with OneMembership program covers" loading="lazy">
+    <span class="goal__om-body">
+      <span class="goal__om-name">OneMembership</span>
+      <span class="goal__om-text">Get a structured plan with new workouts every day, based on your goals and level</span>
+      <span class="goal__join">
+        <span class="goal__join-label">Join now</span>
+        <span class="goal__join-price">€<span data-pay-amount="v1">19</span><small>/month</small></span>
+      </span>
+    </span>
+  </a>
+
+  <ul class="goal__grid">
+    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+      <img class="goal__img" src="om/images/goal/goal1.webp" width="168" height="77" alt="Woman stretching on the floor" loading="lazy">
+      <span class="goal__label"><span>Start<br>from zero</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
+    </a></li>
+    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+      <img class="goal__img" src="om/images/goal/goal2.webp" width="168" height="77" alt="Woman in a backbend pose" loading="lazy">
+      <span class="goal__label"><span>Improve<br>mobility</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
+    </a></li>
+    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+      <img class="goal__img" src="om/images/goal/goal3.webp" width="168" height="77" alt="Woman training with a dumbbell" loading="lazy">
+      <span class="goal__label"><span>Build<br>strength</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
+    </a></li>
+    <li><a class="goal__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+      <img class="goal__img" src="om/images/goal/goal4.webp" width="168" height="77" alt="Woman in a front split" loading="lazy">
+      <span class="goal__label"><span>Front or<br>middle splits</span><img src="om/images/goal/arrow.svg" width="27.44" height="27.5" alt=""></span>
+    </a></li>
+  </ul>
+</section>
+
+<!-- A TRAINING PLAN THAT KEEPS YOU GOING (Figma 9619:7221, 390×1017): телефон з головним екраном
+     (мокап — експорт Figma 9619:7226) і 4 рожеві переваги, які наїжджають на низ телефона. -->
+<section class="plan om-glow">
+  <div class="plan__head">
+    <h2 class="plan__title">A training plan<br>that keeps you going</h2>
+    <p class="plan__sub">Not just a library of workouts —<br>a guided journey with daily training so you always know what to do next</p>
+  </div>
+  <div class="plan__body">
+    <img class="plan__phone" src="om/images/plan/phone.webp" width="266.25" height="548.35" alt="OneMembership home screen: Hello, Li — pick up where you left off" loading="lazy">
+    <ul class="plan__list">
+      <li class="plan__item"><img src="om/images/plan/ic-calendar.svg" width="30.37" height="32.14" alt=""><p><b>Daily training plan</b><span>Get new workouts each day based on your goal</span></p></li>
+      <li class="plan__item"><img src="om/images/plan/ic-chart.svg" width="27.37" height="30.77" alt=""><p><b>Track your progress</b><span>See real improvements and stay motivated</span></p></li>
+      <li class="plan__item"><img src="om/images/plan/ic-goal.svg" width="30" height="26.62" alt=""><p><b>Personalized for you</b><span>Based on your goal, level and available time</span></p></li>
+      <li class="plan__item"><img src="om/images/plan/ic-fire.svg" width="26" height="33.18" alt=""><p><b>Stay consistent</b><span>A clear plan that keeps you training long-term</span></p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- REAL PEOPLE. REAL PROGRESS (Figma 9588:35710, 390×571). Слайдер «до/після» — Swiper 11.
+     Тексти, фото й аватарки — з еталона «ука» (.rw-swiper), ті самі відгуки, що в Figma-стрічці «отзывы» 9588:35502. -->
+<section class="rv">
+  <h2 class="rv__title">Real people.<br>Real progress</h2>
+  <div class="swiper rv__swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r1-before.webp" width="171" height="150" alt="Lucie before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r1-after.webp" width="171" height="150" alt="Lucie after 8 weeks" loading="lazy"><figcaption class="rv__tag">after 8 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>I stopped thinking I was just ‘not flexible enough.’” I’d stretched but never really knew what I was working on. With the  Full body mobility - every lesson gave me a clear next step &amp; progression</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-1.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Lucie</b><span>32, Germany</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r2-before.webp" width="171" height="150" alt="Daniela before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r2-after.webp" width="171" height="150" alt="Daniela after 8 weeks" loading="lazy"><figcaption class="rv__tag">after 8 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>I thought I just needed to stretch harder. The program showed me where I actually needed more mobility and control. Seeing the distance change week by week made me want to keep going.</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-2.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Daniela</b><span>34, CROATIA</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r3-before.webp" width="171" height="150" alt="Andrew before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r3-after.webp" width="171" height="150" alt="Andrew after 8 weeks" loading="lazy"><figcaption class="rv__tag">after 8 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>Every little improvement made me trust my body more. Now the split feels like something I’m building, not something I was either born able to do or not.</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-3.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Andrew</b><span>36, Germany</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r4-before.webp" width="171" height="150" alt="Maria before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r4-after.webp" width="171" height="150" alt="Maria after 8 weeks" loading="lazy"><figcaption class="rv__tag">after 8 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>When I started, my hamstrings felt so tight and I always had to force my way into a deeper fold. Now I can reach much further with less tension, better control, and it actually feels easier in my body.</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-4.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Maria</b><span>26, UK</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r5-before.webp" width="171" height="150" alt="Lucie before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r5-after.webp" width="171" height="150" alt="Lucie after 8 weeks" loading="lazy"><figcaption class="rv__tag">after 8 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>Just finished my Front Split training, and I’m honestly amazed by the progress! 😍 I’m so happy with how far I’ve come, and I can’t thank you enough for creating such an amazing program</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-5.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Lucie</b><span>32, Germany</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r6-before.webp" width="171" height="150" alt="Teodora before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r6-after.webp" width="171" height="150" alt="Teodora after 10 weeks" loading="lazy"><figcaption class="rv__tag">after 10 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>I wanted to share some feedback on the Middle Split program! I took a two-week break and then came back to it, and the progress is actually insane! I’m so happy with the program and the results! 💗💗💗</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-6.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Teodora</b><span>29, Italy</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r7-before.webp" width="171" height="150" alt="Sophie before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r7-after.webp" width="171" height="150" alt="Sophie after 12 weeks" loading="lazy"><figcaption class="rv__tag">after 12 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>I'm so proud of my progress with the Front &amp; Middle Split course! 🥹✨ I'm getting closer and closer to touching the floor, and it's so exciting to see how far I've come. Can't wait to see what's next!</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-7.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Sophie</b><span>34, USA</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r8-before.webp" width="171" height="150" alt="Anna before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r8-after.webp" width="171" height="150" alt="Anna after 12 weeks" loading="lazy"><figcaption class="rv__tag">after 12 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>I’m so proud of my progress the course! 🥹!  I’m getting closer and closer to touching the floor, and it’s so exciting to see how far I’ve come. Can’t wait to see what’s next!</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-8.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Anna</b><span>30, Spain</span></p>
+        </div>
+      </div>
+      <div class="swiper-slide rv__slide">
+        <div class="rv__photos">
+          <figure class="rv__photo"><img src="om/images/reviews/r9-before.webp" width="171" height="150" alt="Alana before the program" loading="lazy"><figcaption class="rv__tag">before</figcaption></figure>
+          <figure class="rv__photo"><img src="om/images/reviews/r9-after.webp" width="171" height="150" alt="Alana after 12 weeks" loading="lazy"><figcaption class="rv__tag">after 12 weeks</figcaption></figure>
+        </div>
+        <blockquote class="rv__quote"><img src="om/images/reviews/quote.svg" width="15" height="13" alt=""><p>Had to share this! I’m so proud of how far I’ve come with the course. Seeing my progress makes me want to keep going</p></blockquote>
+        <div class="rv__author">
+          <img class="rv__avatar" src="om/images/reviews/avatar-9.webp" width="29" height="29" alt="" loading="lazy">
+          <p><b>Alana</b><span>26, Brazil</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="om-ctrl rv__ctrl">
+    <div class="om-dots rv__dots"></div>
+    <div class="om-arrows">
+      <button class="om-arrow om-arrow--prev" type="button" aria-label="Previous review"><img src="om/images/common/arrow.svg" width="45" height="45" alt=""></button>
+      <button class="om-arrow om-arrow--next" type="button" aria-label="Next review"><img src="om/images/common/arrow.svg" width="45" height="45" alt=""></button>
+    </div>
+  </div>
+</section>
+
+<!-- BEST VALUE (Figma 9588:35981, 390×535): рожева картка з ціною €19/month. Уся картка — посилання на оплату. -->
+<section class="bv">
+  <a class="bv__card check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+    <span class="bv__badge"><img src="om/images/value/flame.svg" width="27.67" height="31.23" alt="">Best value</span>
+    <span class="bv__body">
+      <span class="bv__head">
+        <span class="bv__title">Get your personal training plan today</span>
+        <span class="bv__sub">Get your personal training plan today</span>
+      </span>
+      <span class="bv__price"><span data-pay-currency="v1">€</span><span data-pay-amount="v1">19</span><small>/month</small></span>
+      <span class="bv__list">
+        <span class="bv__li"><img src="om/images/value/check.svg" width="30" height="30" alt="">Full access to 10+ programs</span>
+        <span class="bv__li"><img src="om/images/value/check.svg" width="30" height="30" alt="">New workouts every day</span>
+        <span class="bv__li"><img src="om/images/value/check.svg" width="30" height="30" alt="">14-day money-back guarantee</span>
+      </span>
+      <span class="bv__btn">Get my plan <img src="om/images/common/btn-arrow-dark.svg" width="14" height="12" alt=""></span>
+    </span>
+  </a>
+</section>
+
+<!-- CONTACTS (Figma 9590:36234, 390×361). Розмітка і платіжні значки — з «сука 83» (11-contacts).
+     Копірайт — рядок з макета (ZBL COMPANY BV, як у SITE_PLAYBOOK, розділ 5). -->
+<section class="ct">
+  <h2 class="ct__title">Contacts</h2>
+  <div class="ct__grid">
+    <a class="ct__card" href="https://www.instagram.com/zubalenok" target="_blank" rel="noopener">
+      <img class="ct__ig" src="om/images/contacts/instagram.webp" width="34" height="34" loading="lazy" alt="Instagram">
+      <span>Zubalenok</span>
+    </a>
+    <a class="ct__card" href="mailto:support_zubalenok@zbl.agency">
+      <span class="ct__mail"><img src="om/images/contacts/mail.svg" width="36" height="28" loading="lazy" alt="Email"></span>
+      <span>Email</span>
+    </a>
+    <a class="ct__card" href="https://www.instagram.com/zubalenok.team" target="_blank" rel="noopener">
+      <img class="ct__sup" src="om/images/contacts/support.svg" width="31.34" height="30" loading="lazy" alt="Support">
+      <span>Support</span>
+    </a>
+  </div>
+  <div class="ct__legal">
+    <a class="ct__policy" href="/policy">Privacy Policy and user agreement</a>
+    <p class="ct__copy">© 2026 ,  ZBL COMPANY BV, Roeselare, BE 1022336448</p>
+  </div>
+  <ul class="ct__pay" aria-label="Payment methods">
+    <li class="ct__pm ct__pm--visa"><img src="om/images/contacts/visa.svg" loading="lazy" width="23" height="7" alt="Visa"></li>
+    <li class="ct__pm ct__pm--b ct__pm--mc"><img src="om/images/contacts/mc.svg" loading="lazy" width="15" height="11" alt="Mastercard"></li>
+    <li class="ct__pm ct__pm--b ct__pm--klarna"><img src="om/images/contacts/klarna.webp" loading="lazy" width="33" height="17" alt="Klarna"></li>
+    <li class="ct__pm ct__pm--full"><img src="om/images/contacts/amex.svg" loading="lazy" width="33" height="20" alt="American Express"></li>
+    <li class="ct__pm ct__pm--b ct__pm--amazon"><img src="om/images/contacts/amazon.svg" loading="lazy" width="28" height="6" alt="Amazon Pay"></li>
+    <li class="ct__pm ct__pm--full"><img src="om/images/contacts/apple.svg" loading="lazy" width="33" height="20" alt="Apple Pay"></li>
+    <li class="ct__pm ct__pm--b ct__pm--gpay"><img src="om/images/contacts/gpay.svg" loading="lazy" width="22" height="8" alt="Google Pay"></li>
+  </ul>
+</section>
+
+<!-- FAQ (Figma 9590:36508): питання з іконкою «Q», відповідь — повідомлення-«бульбашка» від Карини.
+     Акордеон — om/js/faq.js (копія «сука 83/ny/js/faq.js»): відкрите одне питання, на старті всі закриті.
+     Службові примітки з макета «(Confirm… / Add the exact… / Insert the approved…)» на сторінку не винесені. -->
+<section class="faq">
+  <h2 class="sr-only">FAQ</h2>
+  <div class="faq__list">
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a1">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">How is my training plan personalized?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a1">
+        <div class="faq__msg">
+          <p class="faq__bubble">After you join OneMembership, you’ll answer a short quiz about your goal, fitness level, how often you want to train and how much time you have. We use your answers to recommend workouts and build a clear plan for you</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a2">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">What happens after I join?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a2">
+        <div class="faq__msg">
+          <p class="faq__bubble">You’ll get access to the OneMembership platform. First, complete the short onboarding quiz. Then you’ll see your recommended plan and the workouts selected for your goal</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a3">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">Can I choose how often I train?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a3">
+        <div class="faq__msg">
+          <p class="faq__bubble">Yes. In the quiz, you can choose how many days per week you want to train. Your plan will be arranged around your preferred schedule</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a4">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">What if I’m a beginner?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a4">
+        <div class="faq__msg">
+          <p class="faq__bubble">That’s absolutely fine. Choose Beginner or Start From Zero in the quiz. Your plan will start with suitable workouts and simple instructions. You don’t need to be flexible or experienced to begin</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a5">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">What goals can I choose?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a5">
+        <div class="faq__msg">
+          <p class="faq__bubble">You can choose a goal such as splits, mobility, strength or starting from zero. The quiz will also ask about your level and schedule so we can recommend suitable workouts</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a6">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">Will I get a new workout every day?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a6">
+        <div class="faq__msg">
+          <p class="faq__bubble">Your plan gives you a clear workout to follow on each scheduled training day. Workouts are selected from the OneMembership programs to fit your goal and level. Rest days may also be included</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a7">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">Do I get access to all programs?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a7">
+        <div class="faq__msg">
+          <p class="faq__bubble">Your plan gives you a clear workout to follow on each scheduled training day. Workouts are selected from the OneMembership programs to fit your goal and level. Rest days may also be included</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a8">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">Do I need any equipment?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a8">
+        <div class="faq__msg">
+          <p class="faq__bubble">Many workouts can be done at home. Some sessions may use simple equipment. Check the details of the workout before you start</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a9">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">How long are the workouts?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a9">
+        <div class="faq__msg">
+          <p class="faq__bubble">Workout length depends on the selected lesson and your plan. You’ll be able to see the workout details before you begin</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a10">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">Can I change my goal or training schedule later?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a10">
+        <div class="faq__msg">
+          <p class="faq__bubble">If your goal or schedule changes, you can update your preferences on the platform. Your recommended plan can then be adjusted.</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a11">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">How much does OneMembership cost?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a11">
+        <div class="faq__msg">
+          <p class="faq__bubble">OneMembership costs €<span data-pay-amount="v1">19</span> per month. Your membership gives you access to the programs and your recommended training plan. The exact payment and renewal details are shown at checkout</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a12">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">How does billing work?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a12">
+        <div class="faq__msg">
+          <p class="faq__bubble">Your membership is billed according to the terms shown at checkout. Please review the price, billing frequency and renewal details before completing your purchase</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a13">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">Can I cancel my membership?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a13">
+        <div class="faq__msg">
+          <p class="faq__bubble">You can cancel according to the cancellation instructions in your account or the support information provided at checkout.</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a14">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">What is the 14-day money-back guarantee?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a14">
+        <div class="faq__msg">
+          <p class="faq__bubble">OneMembership offers a 14-day money-back guarantee subject to its terms. Please review the guarantee conditions before purchasing.</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+    <div class="faq__item">
+      <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-a15">
+        <img class="faq__icon" src="om/images/faq/q.svg" width="49.2" height="54.2" alt="">
+        <span class="faq__text">How do I get my workouts?</span>
+        <img class="faq__chev" src="om/images/faq/chevron.svg" width="22.02" height="14" alt="">
+      </button>
+      <div class="faq__a" id="faq-a15">
+        <div class="faq__msg">
+          <p class="faq__bubble">After joining, you’ll find your plan and workouts on the OneMembership platform. You may also receive email reminders with a link to your scheduled workout, if email reminders are enabled</p>
+          <img class="faq__tail" src="om/images/faq/tail.svg" width="35.32" height="26" alt="">
+          <span class="faq__ava"><img src="om/images/faq/avatar.webp" width="86" height="86" alt="" loading="lazy"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- FIXED ACTION BAR (Figma 8198:4694, 390×159): поза .page, власний zoom; з'являється після прокрутки > 200px (om/js/bar.js з «сука 83»). -->
+<section class="bar default" aria-label="Special offer">
+    <a class="bar__price check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">
+        <span class="bar__today">Today</span>
+        <span class="bar__new"><span data-pay-currency="v1">€</span><span data-pay-amount="v1">19</span></span>
+        <span class="bar__old"><s>€29<small>/month</small></s><img src="om/images/bar/strike.svg" width="89" height="2" alt=""></span>
+    </a>
+    <a class="om-btn bar__btn check-click" href="https://zubalenok.online/shop/item/13460" data-pay="v1">Start today <img src="om/images/bar/arrow.svg" width="37.24" height="35.12" alt=""></a>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="om/js/sliders.js"></script>
+<script src="om/js/faq.js"></script>
+<script src="om/js/bar.js"></script>
+<!--th:pay=11--></body>
+
+</html>
